@@ -1,0 +1,76 @@
+# RanaFreeTools
+
+> RanaFreeTools is a free online tools website: 19 free tools for everyday tasks — calculators, text tools, image tools, finance and health calculators. No sign-up, no download, no payment. Most tools run entirely in your browser, so your data stays on your device.
+> Tagline: Sab Tools, Ek Jagah, Bilkul Free.
+> Contact: digitalmarketingskills46@gmail.com
+
+## Tools
+
+- [YouTube Thumbnail Downloader](https://www.ranafreetools.online/tools/youtube-thumbnail-downloader): Download YouTube thumbnails in HD and other sizes free — paste any video link, no sign-up.
+- [Image Resizer & Passport Photo Maker](https://www.ranafreetools.online/tools/image-resizer): Resize and compress images online free, or make a passport-size photo (Pakistan passport 35x45mm, US visa 2x2 inch, ID card 30x40mm) with a new background colour.
+- [Image to PDF Converter](https://www.ranafreetools.online/tools/image-to-pdf-converter): Convert JPG, PNG or WebP images to one PDF under 1 MB, free in your browser — combine document photos into a single PDF, no sign-up, no watermark.
+- [JSON Formatter & Validator](https://www.ranafreetools.online/tools/json-formatter): Format, beautify, validate and minify JSON online free — with error line numbers.
+- [Area Calculator](https://www.ranafreetools.online/tools/area-calculator): Calculate land, plot and room area in square feet, kanal and marla — free, no sign-up.
+- [Percentage Calculator](https://www.ranafreetools.online/tools/percentage-calculator): Calculate percentages free — what percent is X of Y, percent of a number, increase and decrease.
+- [Compound Interest Calculator](https://www.ranafreetools.online/tools/compound-interest-calculator): See how savings grow with compound interest — with monthly contributions, free, no sign-up.
+- [Loan Calculator](https://www.ranafreetools.online/tools/loan-calculator): Calculate loan EMI, monthly payment, total interest and total repayment — free, no sign-up.
+- [BMI Calculator](https://www.ranafreetools.online/tools/bmi-calculator): Calculate your BMI from height and weight and see your healthy weight range — free, no sign-up.
+- [Calorie Calculator](https://www.ranafreetools.online/tools/calorie-calculator): Estimate your daily calorie needs and TDEE from age, weight, height and activity — free, no sign-up.
+- [Discount Calculator](https://www.ranafreetools.online/tools/discount-calculator): Work out sale prices and savings from any discount percentage — free, instant, no sign-up.
+- [Word Counter](https://www.ranafreetools.online/tools/word-counter): Count words, characters, sentences, paragraphs and reading time free — with keyword density.
+- [Lorem Ipsum Generator](https://www.ranafreetools.online/tools/lorem-ipsum-generator): Generate Lorem Ipsum placeholder text by paragraphs, sentences or words — free, no sign-up.
+- [MathKit](https://www.ranafreetools.online/tools/mathkit): Free scientific calculator online — plus GCD/LCM, prime factors, quadratic solver and statistics.
+- [Negative Marks Calculator](https://www.ranafreetools.online/tools/negative-marks-calculator): Calculate exam scores with negative marking — 1/4, 1/3, 1/2 or custom penalty. Free, no sign-up.
+- [Text Repeater](https://www.ranafreetools.online/tools/text-repeater): Repeat any text up to 10,000 times with separators and numbering — free, no sign-up.
+- [Time Table Maker](https://www.ranafreetools.online/tools/time-table-maker): Make a printable study or school timetable online free — days, periods, subjects. No sign-up.
+- [Age Calculator](https://www.ranafreetools.online/tools/age-calculator): Calculate your exact age in years, months and days — with 5 modes including age difference and next birthday, free, no sign-up.
+- [QR Code Generator](https://www.ranafreetools.online/tools/qr-code-generator): Generate QR codes free — 8 modes including text, URL, Wi-Fi, vCard and image-to-QR, download as PNG or SVG, no sign-up.
+
+## More tool pages
+
+- [EMI Calculator](https://www.ranafreetools.online/tools/emi-calculator): Calculate your equated monthly instalment (EMI), total interest and total repayment for home, car or personal loans — free, instant, no sign-up.
+- [Statistics Calculator](https://www.ranafreetools.online/tools/statistics-calculator): Mean, median, mode, range, variance and standard deviation for any list of numbers — free, instant, no sign-up.
+- [Compress Image to 20KB](https://www.ranafreetools.online/tools/compress-image-to-20kb): Compress JPG, PNG or WebP images to 20KB for forms and uploads — free, in your browser, no sign-up.
+- [Compress Image to 50KB](https://www.ranafreetools.online/tools/compress-image-to-50kb): Compress JPG, PNG or WebP images to 50KB — free, in your browser, no sign-up.
+- [Compress Image to 100KB](https://www.ranafreetools.online/tools/compress-image-to-100kb): Compress JPG, PNG or WebP images to 100KB — free, in your browser, no sign-up.
+- [Compress Image to 200KB](https://www.ranafreetools.online/tools/compress-image-to-200kb): Compress JPG, PNG or WebP images to 200KB — free, in your browser, no sign-up.
+- [Passport Size Photo Maker](https://www.ranafreetools.online/tools/passport-size-photo-maker): Make a passport-size photo in 30+ country sizes (Pakistan 35x45mm, US visa 2x2 inch, ID card) with a new background colour — free, no sign-up.
+- [MDCAT Negative Marking Calculator](https://www.ranafreetools.online/tools/mdcat-negative-marking-calculator): Score an MDCAT practice test — 200 questions, 1 mark each, no negative marking — free, instant.
+- [ECAT Negative Marking Calculator](https://www.ranafreetools.online/tools/ecat-negative-marking-calculator): Score an ECAT (UET) practice test — 100 questions, +4 correct, -1 wrong, 400 total — free, instant.
+
+## Categories
+
+- [Math tools](https://www.ranafreetools.online/tools/math): Percentage, area, discount, statistics and scientific calculators, plus exam marking tools.
+- [Finance tools](https://www.ranafreetools.online/tools/finance): Loan, EMI and compound interest calculators.
+- [Health tools](https://www.ranafreetools.online/tools/health): BMI and daily calorie calculators with healthy ranges explained.
+- [Text tools](https://www.ranafreetools.online/tools/text): Word counter, lorem ipsum generator, text repeater and QR code generator.
+- [Image tools](https://www.ranafreetools.online/tools/image): Image resizer, target-size compressors and passport photo maker.
+- [YouTube tools](https://www.ranafreetools.online/tools/youtube): YouTube thumbnail downloader in every available size.
+- [Developer tools](https://www.ranafreetools.online/tools/developer): JSON formatter, validator and minifier with error positions.
+- [Education tools](https://www.ranafreetools.online/tools/education): Negative marking calculators for MDCAT, ECAT and other entry tests, plus a timetable maker.
+
+## Blog guides
+
+- [How to Count Words and Characters Correctly](https://www.ranafreetools.online/blog/how-to-count-words-and-characters-correctly): Learn how word and character counts really work, why different tools give slightly different numbers, and how to stay inside a word limit for essays, articles and applications.
+- [BMI Calculator: What Your BMI Really Means](https://www.ranafreetools.online/blog/bmi-calculator-what-your-bmi-means): BMI is a simple number, but it is easy to misunderstand. Learn how BMI is calculated, what the categories mean, and why it is only a starting point for your health.
+- [Compound Interest Explained: How Your Money Grows](https://www.ranafreetools.online/blog/compound-interest-explained): Compound interest is the reason small, regular savings can grow into a large sum. Learn the formula, see a worked example, and find out what makes the biggest difference.
+- [How to Download a YouTube Thumbnail in High Quality](https://www.ranafreetools.online/blog/how-to-download-youtube-thumbnail): Need the cover image of a YouTube video? Learn how thumbnails work, which sizes YouTube provides, and how to download one in high quality in seconds.
+- [How to Calculate Percentage — With Marks Examples](https://www.ranafreetools.online/blog/how-to-calculate-percentage): Learn how to calculate percentages with marks examples — the formula, step by step, with worked examples.
+- [How to Compress an Image to 20KB Without Losing Quality](https://www.ranafreetools.online/blog/how-to-compress-an-image-to-20kb): Learn how to compress an image to 20KB without losing quality — step by step, with the free Image Resizer tool.
+- [How to Calculate Your Loan EMI (Monthly Payment Explained)](https://www.ranafreetools.online/blog/how-to-calculate-your-loan-emi): Learn how loan EMI is calculated with the formula, a Rs. 500,000 worked example, and how rate and term change your monthly payment and total interest.
+
+## Site pages
+
+- [All free tools](https://www.ranafreetools.online/tools)
+- [Blog](https://www.ranafreetools.online/blog)
+- [About](https://www.ranafreetools.online/about)
+- [Contact](https://www.ranafreetools.online/contact)
+- [Privacy Policy](https://www.ranafreetools.online/privacy)
+- [Terms of Use](https://www.ranafreetools.online/terms)
+- [Disclaimer](https://www.ranafreetools.online/disclaimer)
+- [New Year Planner](https://www.ranafreetools.online/tools/new-year-planner): Free 2027 goal planner — write goals, word of the year and daily habits, get a month-by-month plan to print or save as PDF, no sign-up.
+- [Scientific Calculator](https://www.ranafreetools.online/tools/scientific-calculator): Free online scientific calculator with sin, cos, tan, log, ln, roots, powers, factorial, memory keys and history.
+- [Quadratic Solver](https://www.ranafreetools.online/tools/quadratic-solver): Solve ax² + bx + c = 0 free: roots, discriminant, vertex, axis of symmetry and full steps with the quadratic formula.
+- [Base Converter](https://www.ranafreetools.online/tools/base-converter): Convert numbers between binary, octal, decimal, hexadecimal and any base 2–36 instantly, with a full conversion table.
+- [LCM & GCF Calculator](https://www.ranafreetools.online/tools/lcm-gcf-calculator): Find LCM and GCF (HCF) of any numbers with prime factorization, plus a fraction simplifier. Free, instant, with steps explained.
+- [Unit Converter](https://www.ranafreetools.online/tools/unit-converter): Convert length, weight, temperature, area, volume, speed, time and data units instantly, with formula and full table.

@@ -1,0 +1,1 @@
+{"dependencies":{"@liquid-js/qr-code-styling":"^5.6.1","next":"^14.2.35","react":"18.3.1","react-dom":"18.3.1"},"description":"RanaFreeTools — Sab Tools, Ek Jagah, Bilkul Free. Free online tools, client-side only, no signup.","name":"ranafreetools","private":true,"scripts":{"build":"next build","dev":"next dev","lint":"next lint","start":"next start"},"version":"1.0.0"}
