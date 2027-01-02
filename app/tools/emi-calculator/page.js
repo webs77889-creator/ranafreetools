@@ -5,7 +5,7 @@ import LoanCalculatorTool from "../../../components/tools/LoanCalculator";
 const SLUG = "emi-calculator";
 const NAME = "EMI Calculator";
 const DESCRIPTION =
-  "EMI calculator — find your equated monthly instalment, total interest and total repayment for home, car or personal loans. Free, instant, no sign-up.";
+  "Use this emi calculator to work out your monthly instalment, total interest and total repayment on a home, car or personal loan. Free, no sign-up.";
 
 export const metadata = {
   title: { absolute: "EMI Calculator — Monthly Loan Payment, Free Online" },
@@ -17,71 +17,97 @@ export const metadata = {
 
 const SECTIONS = [
   {
-    h2: "How to calculate your EMI",
-    steps: [
-      "Enter the loan amount — 500,000 for a personal loan, say, or 5,000,000 for a home loan.",
-      "Enter the annual interest rate the bank quoted you, for example 12%.",
-      "Enter the term in years, for example 5.",
-      "Your EMI (equated monthly instalment) appears instantly, together with the total interest and the total repayment.",
-      "Change any number — a shorter term, a lower rate, a smaller loan — and watch the monthly loan payment update in real time.",
-    ],
+    "h2": "How to calculate your EMI",
+    "steps": [
+      "Type in how much you want to borrow. That might be 500,000 for a personal loan or 5,000,000 for a house.",
+      "Add the annual interest rate the bank quoted, such as 12%.",
+      "Add the term in years, for example 5.",
+      "The EMI, meaning equated monthly instalment, shows up straight away with the total interest and total repayment.",
+      "Try a different term, rate or amount and the monthly loan payment updates as you type."
+    ]
   },
   {
-    h2: "How EMI works, and the formula behind it",
-    paragraphs: [
-      "Every loan raises three questions: what leaves your account each month, how much of that is interest, and what the borrowing costs altogether. On a fixed-rate loan the monthly payment never changes, but its ingredients do. Early instalments are mostly interest, because the balance you owe is still large; later ones are mostly principal, as that balance shrinks. The bank collects its profit first — which is precisely why extra payments early in the term save so much.",
-      "The formula is: monthly payment = P × r × (1+r)^n ÷ ((1+r)^n − 1), where P is the loan amount, r is the monthly interest rate (the annual rate divided by 12), and n is the number of monthly payments. Worked example: borrow 1,000,000 at 14% per year for 10 years. The monthly rate is about 1.17% and there are 120 payments, giving an EMI of about 15,527 a month. Across those 120 months you hand back roughly 1,863,197 in total, so the interest alone comes to about 863,197 — nearly as much as the amount borrowed. That is the lesson the numbers teach: the term matters as much as the rate, and a smaller monthly payment is not a cheaper loan.",
-    ],
+    "h2": "How EMI works, and the formula behind it",
+    "paragraphs": [
+      "Three numbers decide whether a loan suits you: the payment each month, how much of it is interest, and the full cost by the end. With a fixed rate the payment stays level, but what it is made of changes. At the start most of it is interest because you still owe nearly everything. Near the end most of it repays the loan itself. That is why paying extra early saves more than paying extra late.",
+      "The formula is monthly payment = P × r × (1+r)^n ÷ ((1+r)^n − 1). P is the amount borrowed, r is the monthly rate (annual rate divided by 12), and n is the number of monthly payments. Say you borrow 1,000,000 at 14% a year for 10 years. That is 120 payments at a monthly rate of about 1.17%, and the EMI comes to about 15,527. Over the full term you repay roughly 1,863,197, so interest takes about 863,197 of it. The monthly figure looks manageable. The total tells the real story, and a longer term is not a cheaper loan just because each month feels lighter."
+    ]
   },
   {
-    h2: "Common uses: home, car and personal loans",
-    paragraphs: [
-      "Home loans are the biggest use. Before committing to 15 or 20 years of payments, an EMI calculator shows exactly what each month will cost — and how much extra a single percentage point on the rate adds across the whole term. Car loans and personal loans follow the same maths on a shorter scale: a 3-year car loan and a 5-year car loan can differ by tens of thousands in total interest even when their monthly payments look close.",
-      "It is also the honest way to compare bank offers. Two quotes of 12% and 13% sound almost identical, yet on a 5,000,000 home loan over 20 years the gap runs to hundreds of thousands of rupees. And it answers the affordability question directly: as a rule of thumb, keep your combined EMIs under 30–40% of your monthly income, so one bad month does not break the budget.",
-    ],
+    "h2": "Common uses: home, car and personal loans",
+    "paragraphs": [
+      "House loans are the usual reason people open an emi calculator. Before signing up for 15 or 20 years of payments, you can see what one percentage point on the rate does over the whole term. Cars and personal loans use the same maths over fewer years. A car loan over 3 years and the same loan over 5 years can sit close together month to month yet end tens of thousands apart in interest.",
+      "Comparing two bank quotes is the other good use. On a 5,000,000 home loan over 20 years, 12% against 13% sounds like a small gap, but the difference over the term runs into hundreds of thousands of rupees. For affordability, a rough rule is to keep all your EMIs together under 30–40% of monthly take-home pay. Past that, one bad month can put the whole budget under strain."
+    ]
   },
   {
-    h2: "EMI vs flat-rate interest: the trap to watch",
-    paragraphs: [
-      "Not every loan charges interest the EMI way. Some car and personal loans in Pakistan use flat-rate interest, where the bank applies the quoted rate to the full original amount for the entire term — even though you are paying the balance down every month. On a 1,000,000 loan at 14% flat for 10 years, the interest is 14% × 10 × 1,000,000 = 1,400,000. Compare that with the roughly 863,197 of total interest on the same loan charged the EMI, or reducing-balance, way.",
-      "Two loans quoting the identical rate can therefore cost wildly different amounts. Before comparing offers, always ask whether the rate is flat or reducing-balance. This calculator uses the reducing-balance EMI formula, which is how most bank home and personal loans in Pakistan are charged — but confirm the method with your lender in writing, because the method matters more than the rate.",
-    ],
+    "h2": "EMI vs flat-rate interest: the trap to watch",
+    "paragraphs": [
+      "Some car and personal loans in Pakistan are not charged this way at all. They use flat-rate interest, where the rate is applied to the full amount you borrowed for the whole term, even though your balance drops every month. Take 1,000,000 at 14% flat for 10 years. Interest is 14% × 10 × 1,000,000, which is 1,400,000. The same loan on a reducing balance, the way this calculator works, costs about 863,197 in interest.",
+      "So two loans can quote the same 14% and still cost very different amounts. Always ask the lender one direct question: is this rate flat or reducing-balance? Most bank home and personal loans in Pakistan use reducing balance, but get the method confirmed in writing. It matters more than a small difference in the rate."
+    ]
   },
   {
-    h2: "How extra payments cut your loan short",
-    paragraphs: [
-      "Early instalments being mostly interest has a flip side: extra money paid early saves a disproportionate amount, because every extra rupee in year one removes years of interest that would have been charged on it. Return to the example above — 1,000,000 at 14% over 10 years, EMI about 15,527, total interest about 863,197.",
-      "Add just 1,000 a month, paying 16,527 instead of 15,527, and the loan clears in 106 months (8 years 10 months) instead of 120; total interest falls to about 743,914, a saving of roughly 119,283. Add 2,000 a month and it clears in 95 months (7 years 11 months), with interest near 655,474 — about 207,723 saved. Even one extra EMI each year, thirteen payments instead of twelve, finishes the loan in 104 months (8 years 8 months) and saves around 132,081.",
-      "The pattern holds at any loan size: extra money goes straight to principal, the balance falls faster, and every later month charges less interest. The earlier you start, the larger the saving — an extra payment in the first year is worth far more than the same payment in the last. Before paying extra, ask whether your bank charges a prepayment fee, and whether extra payments shorten the tenure or merely lower the EMI; shortening the tenure saves more.",
-    ],
+    "h2": "How extra payments cut your loan short",
+    "paragraphs": [
+      "Because early instalments carry so much interest, extra money paid early does outsized work. It cuts the balance, and every later month then charges interest on a smaller amount. Use the earlier example again: 1,000,000 at 14% over 10 years, EMI about 15,527, total interest about 863,197.",
+      "Add 1,000 a month and pay 16,527 instead. The loan ends in 106 months, which is 8 years 10 months, and interest falls to about 743,914. You save roughly 119,283. Add 2,000 a month and it ends in 95 months (7 years 11 months), with interest near 655,474, a saving of about 207,723. One extra EMI a year, thirteen payments instead of twelve, finishes it in 104 months (8 years 8 months) and saves around 132,081.",
+      "The same pattern holds for a small loan or a large one. Extra money goes to principal, the balance falls faster, and interest shrinks from then on. A payment in year one is worth much more than the same payment in the last year. Before you start, ask about prepayment fees, and ask for extra payments to shorten the tenure rather than lower the EMI. Shortening the tenure saves more."
+    ]
   },
   {
-    h2: "Tips before you sign",
-    paragraphs: [
-      "A shorter term is almost always cheaper overall, even though the monthly payment is higher. On a 500,000 loan at 12%, five years costs about 167,000 in interest while ten years costs about 361,000 — more than double for the same borrowing. If the higher EMI fits your income, take the shorter term. Then read the fine print: processing fees, insurance and prepayment charges sit outside the EMI, and a bank quoting a low rate with heavy fees can end up dearer than one with a slightly higher rate and no fees.",
-      "Treat the figures here as estimates, not a loan offer. Your real EMI depends on the bank's final rate, the exact tenure and your credit profile. Before signing anything, get the final EMI, the total repayment and every extra charge confirmed by the lender in writing.",
-    ],
-  },
+    "h2": "Tips before you sign",
+    "paragraphs": [
+      "A shorter term usually costs less overall, even with a higher monthly payment. Borrow 500,000 at 12% and five years costs about 167,000 in interest. Stretch it to ten years and interest is about 361,000, more than double for the same money. If the higher EMI fits your income, the shorter term is normally the better buy. Then check the charges that sit outside the EMI: processing fees, insurance and prepayment charges. A low rate with heavy fees can cost more than a slightly higher rate with none.",
+      "Treat these figures as estimates for planning, not as a loan offer. Your actual EMI depends on the bank's final rate, the exact tenure and your credit profile. Before signing, get the final EMI, total repayment and every extra charge from the lender in writing."
+    ]
+  }
 ];
 
 const FAQS = [
-  { q: "What is EMI?", a: "EMI is the Equated Monthly Instalment — the fixed amount you pay the bank every month until the loan is fully repaid. Each payment covers the month's interest plus a slice of the loan amount, so the balance shrinks a little with every instalment." },
-  { q: "How is EMI calculated?", a: "With the formula EMI = P × r × (1+r)^n ÷ ((1+r)^n − 1), where P is the loan amount, r is the monthly interest rate (annual rate ÷ 12), and n is the number of monthly payments. This calculator does the maths instantly — enter the amount, rate and years." },
-  { q: "Does my EMI change during the loan?", a: "On a fixed-rate loan, no: the EMI stays the same for the whole term. On a floating-rate loan the bank can move the rate, and your EMI or your tenure moves with it. Ask which type you are being offered before you sign." },
-  { q: "What happens if I pay extra (prepayment)?", a: "Extra payments reduce the principal, so interest on every future month falls. Even one extra payment a year can cut months off a home loan and save a large amount of interest. Check first whether your bank charges a prepayment fee — many do not, but some do." },
-  { q: "How much EMI can I afford?", a: "As a rule of thumb, keep all your EMIs combined under 30–40% of your monthly take-home income. Beyond that, one emergency — a medical bill, a gap between jobs — can make the payments unmanageable. Test the EMI against your income here before you borrow." },
-  { q: "Can I use this EMI calculator for a car loan?", a: "Yes. A car loan EMI works exactly like any other loan EMI: enter the loan amount, the annual interest rate and the tenure in years, and you get the monthly EMI, total interest and total repayment. The same calculation covers a vehicle loan, a home loan or a personal loan." },
-  { q: "What is the difference between EMI and total repayment?", a: "The EMI is the single fixed payment you make each month; the total repayment is every EMI added together across the whole term — the loan amount plus all the interest. On the 1,000,000 example at 14% over 10 years, the EMI is about 15,527 while the total repayment is about 1,863,197. Banks advertise the EMI because it looks small; the total repayment is the number that tells you what the loan really costs." },
+  {
+    "q": "What is EMI?",
+    "a": "EMI is short for Equated Monthly Instalment. It is the fixed amount you pay each month until the loan is cleared. Part of it covers that month's interest and part repays the amount borrowed, so what you owe drops a little every month."
+  },
+  {
+    "q": "How is EMI calculated?",
+    "a": "With EMI = P × r × (1+r)^n ÷ ((1+r)^n − 1). P is the loan amount, r is the monthly interest rate (annual rate ÷ 12), and n is the number of monthly payments. Enter amount, rate and years here and the calculator does that sum for you."
+  },
+  {
+    "q": "Does my EMI change during the loan?",
+    "a": "Not on a fixed-rate loan. The EMI stays the same from the first month to the last. On a floating-rate loan the bank can move the rate, and then either your EMI or your tenure changes with it. Ask which type you are being offered."
+  },
+  {
+    "q": "What happens if I pay extra (prepayment)?",
+    "a": "Extra money reduces the principal, so interest in every following month is lower. Even one extra payment a year can take months off a home loan. Check for a prepayment fee first. Many banks charge none, but some do."
+  },
+  {
+    "q": "How much EMI can I afford?",
+    "a": "Keep all your EMIs together under about 30–40% of your monthly take-home income. Above that, an emergency such as a medical bill or a gap between jobs can make payments hard to meet. Test the figure against your income here before you borrow."
+  },
+  {
+    "q": "Can I use this EMI calculator for a car loan?",
+    "a": "Yes. A car loan EMI is worked out the same way as any other. Enter the amount, annual interest rate and tenure in years, and you get the monthly EMI, total interest and total repayment. Home and personal loans work the same way."
+  },
+  {
+    "q": "What is the difference between EMI and total repayment?",
+    "a": "The EMI is one month's payment. Total repayment is every EMI added together, so the loan amount plus all the interest. On 1,000,000 at 14% over 10 years the EMI is about 15,527 and total repayment is about 1,863,197. Banks quote the EMI because it looks small. Total repayment shows what the loan really costs."
+  }
 ];
 
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(landingJsonLd({ slug: SLUG, name: NAME, description: DESCRIPTION, hub: "Finance", category: "FinanceApplication", features: ["Monthly payment (EMI)", "Total interest and total repayment", "Works for home, car and personal loans", "Estimate only — not a bank offer"], faqs: FAQS, dateModified: "2026-12-20", steps: SECTIONS[0].steps })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(landingJsonLd({ slug: SLUG, name: NAME, description: DESCRIPTION, hub: "Finance", category: "FinanceApplication", features: [
+  "Monthly instalment (EMI)",
+  "Total interest and total repayment",
+  "For home, car and personal loans",
+  "An estimate, not a bank offer"
+], faqs: FAQS, dateModified: "2027-01-02", steps: SECTIONS[0].steps })) }} />
       <LandingShell slug={SLUG}
         category="Finance"
         title={NAME}
-        lead="Find your monthly loan payment in seconds — EMI, total interest and total repayment for home, car or personal loans. Free."
+        lead="Enter the loan amount, rate and years to see your monthly payment, total interest and total repayment for a home, car or personal loan."
         mainTool={{ slug: "loan-calculator", name: "Loan Calculator" }}
         sections={SECTIONS}
         faqs={FAQS}

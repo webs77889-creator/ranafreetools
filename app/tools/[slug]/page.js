@@ -119,7 +119,7 @@ function toolJsonLd(tool) {
   const hubSlug = tool.category.toLowerCase();
   // dateModified: all tool pages changed in the 13 Nov 2026 file-26 fixes;
   // tools added later carry their own launch date.
-  const dateModified = "2026-12-20";
+  const dateModified = "2027-01-02";
   // aggregateRating/review appear ONLY when the page has real approved
   // reviews (lib/reviews.js) — with none, the fields are absent.
   const reviewData = getReviewJsonLd(tool.slug) || {};

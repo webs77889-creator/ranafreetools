@@ -58,6 +58,7 @@
 - [How to Calculate Percentage — With Marks Examples](https://www.ranafreetools.online/blog/how-to-calculate-percentage): Learn how to calculate percentages with marks examples — the formula, step by step, with worked examples.
 - [How to Compress an Image to 20KB Without Losing Quality](https://www.ranafreetools.online/blog/how-to-compress-an-image-to-20kb): Learn how to compress an image to 20KB without losing quality — step by step, with the free Image Resizer tool.
 - [How to Calculate Your Loan EMI (Monthly Payment Explained)](https://www.ranafreetools.online/blog/how-to-calculate-your-loan-emi): Learn how loan EMI is calculated with the formula, a Rs. 500,000 worked example, and how rate and term change your monthly payment and total interest.
+- [What Is a JSON File (and How to Format One)](https://www.ranafreetools.online/blog/what-is-a-json-file-and-how-to-format-one): JSON is the plain-text format apps use to send data to each other. Learn what the brackets and quotes mean, and how to format messy JSON so you can read it.
 
 ## Site pages
 

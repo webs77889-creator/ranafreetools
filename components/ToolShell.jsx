@@ -14,7 +14,7 @@ export default function ToolShell({ tool, children }) {
   const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   // dateModified matches the WebApplication JSON-LD in app/tools/[slug]/page.js:
   // all tool pages changed in the 13 Nov 2026 file-26 fixes.
-  const dateModified = "2026-12-20";
+  const dateModified = "2027-01-02";
   const toc = [
     { id: "how-to-use", label: `How to use the ${tool.name}` },
     ...(tool.example ? [{ id: "how-it-works", label: "How it works" }] : []),
